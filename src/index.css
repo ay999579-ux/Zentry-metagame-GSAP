@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+
+*{
+    font-family: system-ui;
+    
+}
+
+#p{
+  font-family:monospace;
+}
+
+::-webkit-scrollbar{
+    display: none;
+}
+
+
+
